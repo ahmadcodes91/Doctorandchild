@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SUNRISE Dental Clinic & Child Dental Care</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f7fbff;
+color:#333;
+line-height:1.6;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.08);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav h2{
+color:#1e88e5;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:linear-gradient(135deg,#00b4db,#0083b0);
+color:white;
+padding:40px;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:25px;
+}
+
+.btn{
+background:white;
+color:#0083b0;
+padding:12px 25px;
+border:none;
+border-radius:30px;
+font-weight:600;
+cursor:pointer;
+text-decoration:none;
+}
+
+/* SECTION */
+
+section{
+padding:70px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:32px;
+margin-bottom:40px;
+color:#0083b0;
+}
+
+/* SERVICES */
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.service-card{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.service-card:hover{
+transform:translateY(-8px);
+}
+
+.service-card h3{
+margin-bottom:10px;
+color:#0083b0;
+}
+
+/* ABOUT */
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:12px;
+}
+
+/* REVIEWS */
+
+.reviews{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.review{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.stars{
+color:gold;
+font-size:18px;
+}
+
+/* BOOKING */
+
+.booking form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.booking input,
+.booking textarea{
+padding:12px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+.booking button{
+background:#0083b0;
+color:white;
+border:none;
+padding:12px;
+border-radius:6px;
+cursor:pointer;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin:10px 0;
+}
+
+/* FOOTER */
+
+footer{
+background:#0083b0;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:800px){
+
+.about{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:34px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<h2>SUNRISE Dental Clinic</h2>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#reviews">Reviews</a></li>
+<li><a href="#booking">Book</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div>
+
+<h1>SUNRISE Dental Clinic & Child Dental Care</h1>
+
+<p>Advanced Dental Treatment with Gentle Care for Adults & Children</p>
+
+<a href="#booking" class="btn">Book Appointment</a>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+
+<h2 class="section-title">Our Dental Services</h2>
+
+<div class="services">
+
+<div class="service-card">
+<h3>General Dental Checkup</h3>
+<p>Comprehensive dental examinations to detect cavities, gum diseases, and other oral health issues.</p>
+</div>
+
+<div class="service-card">
+<h3>Teeth Cleaning & Scaling</h3>
+<p>Professional cleaning to remove plaque, stains, and tartar to maintain healthy gums.</p>
+</div>
+
+<div class="service-card">
+<h3>Dental Fillings</h3>
+<p>Treatment for cavities using safe and durable filling materials.</p>
+</div>
+
+<div class="service-card">
+<h3>Root Canal Treatment</h3>
+<p>Painless root canal procedures to save infected teeth.</p>
+</div>
+
+<div class="service-card">
+<h3>Tooth Extraction</h3>
+<p>Safe removal of severely damaged or problematic teeth.</p>
+</div>
+
+<div class="service-card">
+<h3>Dental Implants</h3>
+<p>Permanent replacement solution for missing teeth.</p>
+</div>
+
+<div class="service-card">
+<h3>Braces & Orthodontics</h3>
+<p>Correct alignment of teeth and jaw using modern orthodontic treatments.</p>
+</div>
+
+<div class="service-card">
+<h3>Teeth Whitening</h3>
+<p>Professional whitening treatments for a brighter smile.</p>
+</div>
+
+<div class="service-card">
+<h3>Child Dental Care</h3>
+<p>Specialized dental treatments for children with a gentle and friendly approach.</p>
+</div>
+
+<div class="service-card">
+<h3>Pediatric Preventive Care</h3>
+<p>Fluoride treatments and sealants to protect children's teeth.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2 class="section-title">About Our Clinic</h2>
+
+<div class="about">
+
+<img src="logo.png" alt="Clinic Logo">
+
+<div>
+
+<p>
+
+SUNRISE Dental Clinic & Child Dental Care provides high-quality dental treatments using modern equipment and a patient-friendly environment.
+
+Our clinic focuses on **comfortable, painless and advanced dental procedures** for both adults and children.
+
+We believe that every patient deserves a healthy and confident smile.
+
+</p>
+
+<br>
+
+<p>
+
+📍 Muzammil Complex, Dodhpur Rd, Muzammil Manzil, Civil Lines,  
+Aligarh, Uttar Pradesh 202001
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- REVIEWS -->
+
+<section id="reviews">
+
+<h2 class="section-title">Patient Reviews</h2>
+
+<div class="reviews">
+
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>Excellent dental treatment. The doctor is very polite and professional.</p>
+</div>
+
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>Very clean clinic and painless root canal experience. Highly recommended!</p>
+</div>
+
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>Great care for children. My child felt comfortable during the treatment.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- BOOKING -->
+
+<section class="booking" id="booking">
+
+<h2 class="section-title">Book an Appointment</h2>
+
+<form id="appointmentForm">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Phone Number">
+
+<input type="date" required>
+
+<textarea placeholder="Message"></textarea>
+
+<button type="submit">Book Appointment</button>
+
+</form>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<p>📍 Muzammil Complex, Dodhpur Rd, Civil Lines, Aligarh</p>
+
+<p>📧 sunrisedental.childdentalcare@gmail.com</p>
+
+<p>📞 Phone: Provided Soon</p>
+
+<p>
+
+<a href="https://www.instagram.com/sunrisedentalclinic22?igsh=YTF6dzN4bjFjeXI5">Instagram</a> |
+<a href="https://share.google/jtPnF6SvpCuUg2gXg">Facebook</a>
+
+</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 SUNRISE Dental Clinic & Child Dental Care</p>
+
+</footer>
+
+<script>
+
+document.getElementById("appointmentForm").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+alert("Appointment request submitted! The clinic will contact you soon.");
+
+});
+
+</script>
+
+</body>
+</html>
